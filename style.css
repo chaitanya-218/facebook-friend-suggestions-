@@ -1,0 +1,104 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+    width: 100%;
+}
+
+body{
+    background-color:  #1f7a8a; 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    gap: 20px;
+
+    
+}
+
+
+.container {           
+    display: flex;
+    justify-content:space-around;
+    flex-wrap: wrap;
+    gap: 30px;
+    padding: 20px;
+  }
+
+  .header {
+    text-align: center;
+    padding: 30px 20px 10px;
+}
+
+.header h1 {
+    color: white;
+    font-size: 48px;
+    margin-bottom: 5px;
+}
+
+.header p {
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 18px;
+}
+
+  .card{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: antiquewhite;
+    background: linear-gradient(to bottom, #f8dfb9 0%, rgb(234, 225, 214) 100%);
+    width: 350px;
+    min-height: 450px; /* Minimum height */
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+.card:hover{
+    transform: translateY(-5px); /* Lift effect */
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3); /* Deeper shadow */
+}
+
+img{
+    margin-top: 0%;
+    border-radius: 25px;
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    padding: 15px;
+    margin-bottom: 0%;
+    filter: brightness(1.05);
+}
+
+h2{
+    padding: 10px;
+    font-size: 33px;
+    font-family: 'Franklin Gothic Medium';
+}
+h3{
+    font-size: 20px;
+    color: grey;
+    transition: color 0.3s ease; /* Smooth color change */
+}
+
+button{
+    margin-top: auto; /* Pushes button to bottom */
+    margin-bottom: 15px;
+    margin-left: 15px;
+    margin-right: 15px;
+    padding: 10px 20px;
+    font-size: 16px;
+    color: white;
+    background-color: #2998ae;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+button:hover{
+    background-color: #217c8c;
+
+}
+button:active{
+    transform: scale(0.98);
+}
+
